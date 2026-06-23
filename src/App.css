@@ -1,0 +1,6 @@
+/* Minimal App styles to satisfy import in App.tsx */
+#center { display:flex; flex-direction:column; align-items:center; gap:1rem; padding:2rem; }
+.hero { display:flex; gap:1rem; align-items:center; }
+.counter { padding:0.5rem 1rem; border-radius:6px; border:1px solid rgba(0,0,0,0.08); }
+.ticks { height:20px }
+#next-steps { display:flex; gap:2rem; padding:2rem; }
